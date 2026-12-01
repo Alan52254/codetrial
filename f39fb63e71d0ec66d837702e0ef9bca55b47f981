@@ -14,5 +14,5 @@
   "status": "pending",
   "schema_version": 1,
   "change_id": "I371df0c3d93bad6dfe2bf02cc4281c64c3c67e3a",
-  "workbench_started": false
+  "workbench_started": true
 }
